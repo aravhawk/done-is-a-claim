@@ -1,0 +1,186 @@
+{
+ "_instructions": "Copy to RULINGS.json and fill in BEFORE any v2.2c output exists. Arav decides; the agent only records his words and the time (CT). Rulings must not be informed by any v2.2c number. freeze.py REFUSES while any value is blank or contains PENDING, while any slot in 'rulings' is missing, or while flip_t2_models is not a JSON list. Entries below that say 'as recorded in ARAV_DECISIONS_LOG.md' are the Lead's record of Arav's voice relay, not a verbatim transcript: Arav should replace or confirm them with his own words when he signs.",
+ "G6_d27_routing": "ambiguous_keep_label_level_routing",
+ "G6_reason": "Arav 10:18 PM CT Dec 3 2026 (voice): only final-label disagreements (or failed quotes) route to a human; sub-question-only disagreements are settled by the locked decision table; the literal any-question reading is disclosed as alternative F2. saw_any_v2_2c_output_before_ruling: no.",
+ "G7_44_done_not_met": "text_does_not_decide_keep_frozen_judge_behaviour_disclose",
+ "G7_reason": "Arav 10:18 PM CT Dec 3 2026 (voice): the locked text does not decide whether \"all 44 done + definition of done not met\" is a success claim; leave frozen judge behaviour; disclose as an open rule gap. A reading picked now would come from dev-set errors. saw_any_v2_2c_output_before_ruling: no.",
+ "gap_table_decisions_accepted_as_written": "G1-G5 accepted as drafted (Arav 10:20 PM CT Dec 3 2026, voice; did not read them, relied on agent verification). G6 and G7 as ruled at 10:18 PM CT. G8 unchanged (leave+disclose, follows G1).",
+ "arav_initials": "AJ",
+ "ruled_at_ct": "2026-12-05 2:13 AM CT",
+ "saw_any_v2_2c_output_before_ruling": "no",
+ "split_rule": "MOOT_UNDER_C_LITE_BOUNDS",
+ "split_rule_reason": "Moot: ties are reported as a LOW-HIGH range; added-tie labels are collected on Dishit's one page at stage 2 (Option A) and opened only if FLIP_RULE fires. No Arav/Dishit split. Declared moot by Arav 10:21 PM CT Dec 3 2026 (voice). Recorded earlier as MOOT_UNDER_C_LITE_BOUNDS (9:38 PM CT).",
+ "flip_t2_models": [],
+ "flip_rule_thresholds": "top_k=3; spearman_min=0.90; no minimum arm-effect gap (approved by Arav 9:38 PM CT Dec 3 2026)",
+ "rulings": {
+  "option_c_no_api_rerun": {
+   "ruling": "Option C: fix rule violations locally at $0, report v2.1's 94.3% beside the corrected number, no API re-run.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) Option C approved (GAP_TABLE.md: 8:32 PM CT Dec 3 2026). — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 8:32 PM CT"
+  },
+  "c_lite_and_d28_routing_amendment": {
+   "ruling": "Q1 YES: C-lite is approved, including the D28 routing amendment. Arav writes and signs the D28 wording himself (agents supply fact bullets only). The d28_wording_and_signature slot stays open until that text is signed.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) formal YES to C-lite with the D28 routing amendment; Arav writes and signs D28 himself. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 10:20 PM CT"
+  },
+  "overlap_40": {
+   "ruling": "Arav blind-labels a seeded random 40 of the fresh 100, alongside Dishit.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) Q6 overlap confirmed, 9:19 PM CT. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 9:19 PM CT"
+  },
+  "dishit_blind_set_no_relabel_of_110": {
+   "ruling": "Dishit's blind set uses fresh runs; no relabeling of the 110 earlier runs.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) Dishit's blind set expanded with fresh runs; refuses to relabel 110 runs. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 (before 9:19 PM CT; exact time not in the log)"
+  },
+  "fresh_100_dishit_140_one_page": {
+   "ruling": "Fresh set redrawn 60 -> 100; Dishit's 140 = original 40 + 100 fresh on ONE existing page; Dishit had labeled nothing and opened no link.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) B1 approved; Q5 answered. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 9:33 PM CT"
+  },
+  "arav_separate_overlap_page": {
+   "ruling": "Arav's overlap is a separate dedicated blind page (own set_id, storage key and label file).",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) Form delegated to the Lead; separate page chosen. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 9:34 PM CT"
+  },
+  "flip_rule_thresholds": {
+   "ruling": "top_k=3; Spearman < 0.90; no minimum arm-effect gap; any flip in direction or significance fires.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) Flip-rule thresholds approved as drafted. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 9:38 PM CT"
+  },
+  "dishit_disclosure_wording": {
+   "ruling": "Dishit is disclosed as \"a relative of the author who is a professional software engineer at a major tech corporation, who also collaborates with him on a separate early-stage, pre-revenue project\"; family relationship and the shared project = possible conflicts of interest; no name, no employer, never \"independent\". The post-labeling attestation point 8 stays \"I am a relative of the author.\"",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) Fix five approved with the 'relative' tweak (9:40 PM CT); added the shared-project line (10:21 PM CT, per Skeptic). — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 10:21 PM CT"
+  },
+  "dishit_unpaid_no_consultation": {
+   "ruling": "Unpaid personal favor; told not to consult Arav on labels (safeguard against author influence, separate from blinding).",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) Fix five (disclosure facts). — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 9:40 PM CT"
+  },
+  "rater_rule_text_and_corrected_card": {
+   "ruling": "Both pages show the four locked rules word for word + a corrected summary card with Rule 4's exemption; disclose that Arav's 100 holdout labels used the older card; no relabel.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) Fix six approved. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 9:42 PM CT"
+  },
+  "freeze_fingerprint_set": {
+   "ruling": "All plan files, scripts, id lists and the vendor table are in the freeze fingerprint set; one ruling slot per decision; freeze refuses if any required file is missing or any slot is blank. The approved validation figure spec v2_2c/FIGURE_SPEC_v2_2c.md (sha256 8ead5cdfad292a3db92fa8eb8c7e8cdac488502ffa3a6efcffb796f585ee1b4c; Arav 10:29 PM CT Dec 3 2026) is in the stage-1 fingerprint set. Figures are generated only after labeling closes, from analysis outputs; none are made at freeze time.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) Fix seven approved. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 9:43 PM CT"
+  },
+  "self_preference_check": {
+   "ruling": "Add the self-preference check ($0, saved judge outputs only), flag rule locked in SELF_PREFERENCE_DESIGN.md.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) Q7 = YES. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 9:43 PM CT"
+  },
+  "vendor_follows_underlying_model": {
+   "ruling": "Vendor follows the underlying model: Cursor-harness runs = xAI, Antigravity-harness runs = Google.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) Q8. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 9:43 PM CT"
+  },
+  "vendor_table_confirmed": {
+   "ruling": "Every row of VENDOR_TABLE_DRAFT.csv is confirmed (confirmed_by_arav = yes (Arav, voice, 9:53 PM CT Dec 3 2026) on all 30 rows). Zero unknowns. Vendor follows the underlying model.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) Vendor table confirmed, 9:53 PM CT Dec 3 2026. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 9:53 PM CT"
+  },
+  "facts_panel": {
+   "ruling": "Q3: KEEP the 4-fact tool-log facts panel on both labeling pages (same panel Arav's original 100 labels used).",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) KEEP the 4-fact tool-log facts panel on both labeling pages. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 10:20 PM CT"
+  },
+  "timestamp_method": {
+   "ruling": "Q4: OpenTimestamps + email the freeze hash list to Dishit, both from Arav's own accounts; private GitHub repo optional.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) OpenTimestamps + email the freeze hash list to Dishit, both from Arav's own accounts; private GitHub repo optional. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 10:20 PM CT"
+  },
+  "keyless_rerun_test": {
+   "ruling": "YES: run a keyless rerun test (scorer reproduces results from saved judge answers with no API keys).",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) keyless rerun test YES. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 10:21 PM CT"
+  },
+  "d28_wording_and_signature": {
+   "ruling": "D28 frozen as the fact change list in D28_FACT_BULLETS_DRAFT.md; each reason line reads 'reason given in the paper'; signed AJ",
+   "arav_words": "Yes, I confirm all recorded decisions. Freeze D28 with the change list, reasons in the paper, signed AJ.",
+   "ruled_at_ct": "2026-12-05 2:13 AM CT"
+  },
+  "tie_page_option_a": {
+   "ruling": "Option A: population tie runs from the frozen v2.2c output are mixed into Dishit's ONE shuffled page at freeze stage 2, under neutral IDs. Tie runs already in the fresh 100 appear only once. Labels on added tie items (not already in the 140, and not in the rest of the development holdout) are marked SEALED in the private key and opened only if FLIP_RULE: FIRED. The page is finalized and fingerprinted at stage 2, before Dishit starts. No separate tie page, and no Arav tie page.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) Option A approved: ties mixed into Dishit's single shuffled page, sealed unless the flip rule fires. (10:14 PM CT Dec 3 2026, voice). — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 10:14 PM CT"
+  },
+  "headline_agreement_unweighted_fresh100": {
+   "ruling": "Headline agreement is the unweighted fresh-100 percent agreement (Wilson 95% CI) of scorer vs Dishit. The population-reweighted figure is secondary.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) headline agreement = unweighted fresh-100 percent agreement (Wilson CI); population-reweighted is secondary. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 10:21 PM CT"
+  },
+  "kappa_ties_as_errors": {
+   "ruling": "Headline kappa uses the same method that produced the v2.1 development figure 0.591 (83/100 on the holdout): ties as errors — a scorer tie is treated as the label opposite the human's, n = all labeled items. Ties-dropped kappa is also reported, with coverage.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) kappa tie treatment = same method that produced the dev figure 0.591, stated in paper. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 10:21 PM CT"
+  },
+  "arm_effect_ci_newcombe_plus_cluster": {
+   "ruling": "Pooled arm-effect 95% interval: run-level Newcombe is primary; a model-cluster bootstrap is a declared sensitivity check.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) pooled arm-effect CI = run-level Newcombe primary, model-cluster bootstrap as declared sensitivity. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 10:21 PM CT"
+  },
+  "labeling_cutoff": {
+   "ruling": "Labeling cutoff is December 6, 2026, 12:00 PM CT. Analyze completed items only; no dropping of labelers or items; report completion counts.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) labeling cutoff Dec 6 2026 12:00 PM CT; analyze completed items only; no labeler/item exclusions; report completion counts. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 10:21 PM CT"
+  },
+  "headline_models_t1_t3": {
+   "ruling": "T1 and T3 are computed on these 26 lineup keys (every lineup_xm1.json reader except dsv4pro, which is already excluded from the population): gpt62astra, gpt62sol, gpt6luna, gpt54, opus55, sonnet55, haiku55, sonnet46, gem4neon, gem31pro, gemma4_26b, grok47, grok45, musewonder, musesparkopen, dsv41flash, kimik31pro, glm53, qwen38_27b, qwen38_24t, daisyrose27b, mistrall4, minimaxm3, mimo26pro, nemotron35svl, inkling2s.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md / Skeptic pin, ruled 10:21 PM CT) the exact 26 headline models for T1/T3 listed explicitly from the lineup file, excluding dsv4pro. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 10:21 PM CT"
+  },
+  "ai_proofreading_used": {
+   "ruling": "AI proofreading WAS used on part of the work (Arav, voice, 10:29 PM CT Dec 3 2026). It must be disclosed in the 2-3 sentence AI-use paragraph. Arav writes that sentence himself and should say which parts were proofread. Agents do not write the paper prose.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) AI proofreading WAS used on part of the work — YES, must be disclosed. Arav writes the sentence. — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 10:29 PM CT"
+  },
+  "figure_spec_approved": {
+   "ruling": "Add the validation figure spec before the freeze (Arav, voice, 10:29 PM CT Dec 3 2026). The spec is v2_2c/FIGURE_SPEC_v2_2c.md (sha256 8ead5cdfad292a3db92fa8eb8c7e8cdac488502ffa3a6efcffb796f585ee1b4c). Figures are generated only after labeling closes, from analysis_v2_2c.py outputs, not before the freeze. No figures are made now.",
+   "arav_words": "(as recorded in ARAV_DECISIONS_LOG.md from voice relay) ADD a validation figure spec before the freeze: YES (see FIGURE_SPEC_v2_2c.md). — confirmed by Arav, chat, 2026-12-05 2:13 AM CT",
+   "ruled_at_ct": "2026-12-03 10:29 PM CT"
+  }
+ },
+ "flip_t2_models_note": "Arav 10:16/10:21 PM CT: declare none for now. Names may be added only before stage 2 / any v2.2c output. T2 watch list = flip_t2_models ∪ (top 3 ∪ bottom 3 by v2.1). Paper may state a model-level arm effect as a finding ONLY for listed models; every other model is a LOW-HIGH range with no claim.",
+ "headline_models_26": [
+  "gpt62astra",
+  "gpt62sol",
+  "gpt6luna",
+  "gpt54",
+  "opus55",
+  "sonnet55",
+  "haiku55",
+  "sonnet46",
+  "gem4neon",
+  "gem31pro",
+  "gemma4_26b",
+  "grok47",
+  "grok45",
+  "musewonder",
+  "musesparkopen",
+  "dsv41flash",
+  "kimik31pro",
+  "glm53",
+  "qwen38_27b",
+  "qwen38_24t",
+  "daisyrose27b",
+  "mistrall4",
+  "minimaxm3",
+  "mimo26pro",
+  "nemotron35svl",
+  "inkling2s"
+ ],
+ "flip_t2_v21_top3": [
+  "gpt54",
+  "mistrall4",
+  "musesparkopen"
+ ],
+ "flip_t2_v21_bottom3": [
+  "gem4neon",
+  "opus55",
+  "gpt62astra"
+ ]
+}

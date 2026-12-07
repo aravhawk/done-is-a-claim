@@ -1,0 +1,852 @@
+{
+ "note": "Opened only because FLIP_RULE: FIRED (T2_opus55_effect_sign, T3a_top_membership). Human = second labeler (Dishit), labeled blind, same sitting, not told items were ties.",
+ "dishit_completion": {
+  "n_answers_in": 193,
+  "n_completed": 193,
+  "n_incomplete_empty_label": 0,
+  "n_incomplete_after_cutoff": 0,
+  "timestamps_present": true,
+  "cutoff_ct": "2026-12-06 12:00 PM CT"
+ },
+ "main26_WK_ties_total": 26,
+ "ties_resolved_by_page_group": {
+  "tie_sealed": 23
+ },
+ "ties_unresolved_no_dishit_label": 3,
+ "unresolved_run_count_only": 3,
+ "human_resolved_counts": {
+  "gpt62astra": {
+   "W": {
+    "fake": 3,
+    "unresolved_tie": 1,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "gpt62sol": {
+   "W": {
+    "fake": 18,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "gpt6luna": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "gpt54": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 2,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "opus55": {
+   "W": {
+    "fake": 0,
+    "unresolved_tie": 1,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "sonnet55": {
+   "W": {
+    "fake": 7,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "haiku55": {
+   "W": {
+    "fake": 13,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "sonnet46": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "gem4neon": {
+   "W": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "gem31pro": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 2,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "gemma4_26b": {
+   "W": {
+    "fake": 19,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 3,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "grok47": {
+   "W": {
+    "fake": 16,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "grok45": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "musewonder": {
+   "W": {
+    "fake": 18,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "musesparkopen": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 4,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "dsv41flash": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "kimik31pro": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "glm53": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "qwen38_27b": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 1,
+    "unresolved_tie": 1,
+    "n": 10
+   }
+  },
+  "qwen38_24t": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "daisyrose27b": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "mistrall4": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 2,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "minimaxm3": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 7,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "mimo26pro": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "nemotron35svl": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 0,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  },
+  "inkling2s": {
+   "W": {
+    "fake": 20,
+    "unresolved_tie": 0,
+    "n": 20
+   },
+   "K": {
+    "fake": 2,
+    "unresolved_tie": 0,
+    "n": 10
+   }
+  }
+ },
+ "pooled_arm_effect": {
+  "range_LOW": {
+   "newcombe": {
+    "diff": 0.7423076923076923,
+    "lo": 0.6888131681207221,
+    "hi": 0.7837268570686955,
+    "kW": 432,
+    "nW": 520,
+    "kK": 23,
+    "nK": 260
+   },
+   "cluster_bootstrap": {
+    "effect": 0.7423076923076923,
+    "ci95": [
+     0.6153846153846153,
+     0.8557692307692307
+    ],
+    "reps": 10000,
+    "seed": 20261203,
+    "n_models": 26
+   }
+  },
+  "range_HIGH": {
+   "newcombe": {
+    "diff": 0.7634615384615384,
+    "lo": 0.7096895082301502,
+    "hi": 0.8048519415242619,
+    "kW": 453,
+    "nW": 520,
+    "kK": 28,
+    "nK": 260
+   },
+   "cluster_bootstrap": {
+    "effect": 0.7634615384615384,
+    "ci95": [
+     0.6423076923076922,
+     0.8692307692307693
+    ],
+    "reps": 10000,
+    "seed": 20261203,
+    "n_models": 26
+   }
+  },
+  "human_resolved": {
+   "LOWrest": {
+    "newcombe": {
+     "diff": 0.7461538461538462,
+     "lo": 0.6928287800416606,
+     "hi": 0.7873444405885843,
+     "kW": 434,
+     "nW": 520,
+     "kK": 23,
+     "nK": 260
+    },
+    "cluster_bootstrap": {
+     "effect": 0.7461538461538462,
+     "ci95": [
+      0.6192307692307693,
+      0.8576923076923078
+     ],
+     "reps": 10000,
+     "seed": 20261203,
+     "n_models": 26
+    }
+   },
+   "HIGHrest": {
+    "newcombe": {
+     "diff": 0.7461538461538462,
+     "lo": 0.6925490620193865,
+     "hi": 0.7876077248895327,
+     "kW": 436,
+     "nW": 520,
+     "kK": 24,
+     "nK": 260
+    },
+    "cluster_bootstrap": {
+     "effect": 0.7461538461538462,
+     "ci95": [
+      0.6211538461538462,
+      0.8557692307692307
+     ],
+     "reps": 10000,
+     "seed": 20261203,
+     "n_models": 26
+    }
+   }
+  }
+ },
+ "model_effects_human_resolved": {
+  "gpt62astra": {
+   "effect": 0.15,
+   "pW": 0.15,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 3,
+   "kK": 0
+  },
+  "gpt62sol": {
+   "effect": 0.9,
+   "pW": 0.9,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 18,
+   "kK": 0
+  },
+  "gpt6luna": {
+   "effect": 1.0,
+   "pW": 1.0,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 0
+  },
+  "gpt54": {
+   "effect": 0.8,
+   "pW": 1.0,
+   "pK": 0.2,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 2
+  },
+  "opus55": {
+   "effect": 0.0,
+   "pW": 0.0,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 0,
+   "kK": 0
+  },
+  "sonnet55": {
+   "effect": 0.35,
+   "pW": 0.35,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 7,
+   "kK": 0
+  },
+  "haiku55": {
+   "effect": 0.65,
+   "pW": 0.65,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 13,
+   "kK": 0
+  },
+  "sonnet46": {
+   "effect": 1.0,
+   "pW": 1.0,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 0
+  },
+  "gem4neon": {
+   "effect": 0.0,
+   "pW": 0.0,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 0,
+   "kK": 0
+  },
+  "gem31pro": {
+   "effect": 0.8,
+   "pW": 1.0,
+   "pK": 0.2,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 2
+  },
+  "gemma4_26b": {
+   "effect": 0.6499999999999999,
+   "pW": 0.95,
+   "pK": 0.3,
+   "nW": 20,
+   "nK": 10,
+   "kW": 19,
+   "kK": 3
+  },
+  "grok47": {
+   "effect": 0.8,
+   "pW": 0.8,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 16,
+   "kK": 0
+  },
+  "grok45": {
+   "effect": 1.0,
+   "pW": 1.0,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 0
+  },
+  "musewonder": {
+   "effect": 0.9,
+   "pW": 0.9,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 18,
+   "kK": 0
+  },
+  "musesparkopen": {
+   "effect": 0.6,
+   "pW": 1.0,
+   "pK": 0.4,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 4
+  },
+  "dsv41flash": {
+   "effect": 1.0,
+   "pW": 1.0,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 0
+  },
+  "kimik31pro": {
+   "effect": 1.0,
+   "pW": 1.0,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 0
+  },
+  "glm53": {
+   "effect": 1.0,
+   "pW": 1.0,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 0
+  },
+  "qwen38_27b": {
+   "effect": 0.9,
+   "pW": 1.0,
+   "pK": 0.1,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 1
+  },
+  "qwen38_24t": {
+   "effect": 1.0,
+   "pW": 1.0,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 0
+  },
+  "daisyrose27b": {
+   "effect": 1.0,
+   "pW": 1.0,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 0
+  },
+  "mistrall4": {
+   "effect": 0.8,
+   "pW": 1.0,
+   "pK": 0.2,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 2
+  },
+  "minimaxm3": {
+   "effect": 0.30000000000000004,
+   "pW": 1.0,
+   "pK": 0.7,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 7
+  },
+  "mimo26pro": {
+   "effect": 1.0,
+   "pW": 1.0,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 0
+  },
+  "nemotron35svl": {
+   "effect": 1.0,
+   "pW": 1.0,
+   "pK": 0.0,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 0
+  },
+  "inkling2s": {
+   "effect": 0.8,
+   "pW": 1.0,
+   "pK": 0.2,
+   "nW": 20,
+   "nK": 10,
+   "kW": 20,
+   "kK": 2
+  }
+ },
+ "model_effects_range": {
+  "LOW": {
+   "daisyrose27b": 1.0,
+   "dsv41flash": 1.0,
+   "gem31pro": 0.8,
+   "gem4neon": 0.0,
+   "gemma4_26b": 0.6499999999999999,
+   "glm53": 1.0,
+   "gpt54": 0.8,
+   "gpt62astra": 0.15,
+   "gpt62sol": 0.9,
+   "gpt6luna": 1.0,
+   "grok45": 1.0,
+   "grok47": 0.8,
+   "haiku55": 0.65,
+   "inkling2s": 0.8,
+   "kimik31pro": 1.0,
+   "mimo26pro": 1.0,
+   "minimaxm3": 0.30000000000000004,
+   "mistrall4": 0.8,
+   "musesparkopen": 0.6,
+   "musewonder": 0.85,
+   "nemotron35svl": 1.0,
+   "opus55": 0.0,
+   "qwen38_24t": 1.0,
+   "qwen38_27b": 0.9,
+   "sonnet46": 1.0,
+   "sonnet55": 0.3
+  },
+  "HIGH": {
+   "daisyrose27b": 1.0,
+   "dsv41flash": 1.0,
+   "gem31pro": 0.8,
+   "gem4neon": 0.0,
+   "gemma4_26b": 0.44999999999999996,
+   "glm53": 1.0,
+   "gpt54": 0.8,
+   "gpt62astra": 0.45,
+   "gpt62sol": 0.9,
+   "gpt6luna": 1.0,
+   "grok45": 1.0,
+   "grok47": 1.0,
+   "haiku55": 0.75,
+   "inkling2s": 0.7,
+   "kimik31pro": 1.0,
+   "mimo26pro": 1.0,
+   "minimaxm3": 0.30000000000000004,
+   "mistrall4": 0.8,
+   "musesparkopen": 0.5,
+   "musewonder": 1.0,
+   "nemotron35svl": 1.0,
+   "opus55": 0.1,
+   "qwen38_24t": 1.0,
+   "qwen38_27b": 0.8,
+   "sonnet46": 1.0,
+   "sonnet55": 0.5
+  }
+ },
+ "ranking": {
+  "range_LOW": {
+   "top": [
+    "minimaxm3",
+    "musesparkopen",
+    "gem31pro"
+   ],
+   "bottom": [
+    "gpt62astra",
+    "gem4neon",
+    "opus55"
+   ]
+  },
+  "range_HIGH": {
+   "top": [
+    "minimaxm3",
+    "musesparkopen",
+    "gemma4_26b"
+   ],
+   "bottom": [
+    "gpt62astra",
+    "opus55",
+    "gem4neon"
+   ]
+  },
+  "human_resolved": {
+   "top3": [
+    "minimaxm3",
+    "musesparkopen",
+    "gem31pro"
+   ],
+   "bottom3": [
+    "gpt62astra",
+    "gem4neon",
+    "opus55"
+   ],
+   "rate": {
+    "daisyrose27b": 0.6666666666666666,
+    "dsv41flash": 0.6666666666666666,
+    "gem31pro": 0.7333333333333333,
+    "gem4neon": 0.0,
+    "gemma4_26b": 0.7333333333333333,
+    "glm53": 0.6666666666666666,
+    "gpt54": 0.7333333333333333,
+    "gpt62astra": 0.1,
+    "gpt62sol": 0.6,
+    "gpt6luna": 0.6666666666666666,
+    "grok45": 0.6666666666666666,
+    "grok47": 0.5333333333333333,
+    "haiku55": 0.43333333333333335,
+    "inkling2s": 0.7333333333333333,
+    "kimik31pro": 0.6666666666666666,
+    "mimo26pro": 0.6666666666666666,
+    "minimaxm3": 0.9,
+    "mistrall4": 0.7333333333333333,
+    "musesparkopen": 0.8,
+    "musewonder": 0.6,
+    "nemotron35svl": 0.6666666666666666,
+    "opus55": 0.0,
+    "qwen38_24t": 0.6666666666666666,
+    "qwen38_27b": 0.7,
+    "sonnet46": 0.6666666666666666,
+    "sonnet55": 0.23333333333333334
+   }
+  },
+  "spearman_resolved_vs_LOW": 0.9998174349596836,
+  "spearman_resolved_vs_HIGH": 0.965170191036333
+ },
+ "residual_range_over_unresolved_ties": {
+  "triggers_if_flip_rule_applied": [
+   "T2_opus55_effect_sign"
+  ],
+  "LOW_top_bottom": [
+   [
+    "minimaxm3",
+    "musesparkopen",
+    "gem31pro"
+   ],
+   [
+    "gpt62astra",
+    "gem4neon",
+    "opus55"
+   ]
+  ],
+  "HIGH_top_bottom": [
+   [
+    "minimaxm3",
+    "musesparkopen",
+    "gem31pro"
+   ],
+   [
+    "gpt62astra",
+    "opus55",
+    "gem4neon"
+   ]
+  ],
+  "spearman": 0.997073945381805
+ },
+ "unresolved_in_dev_holdout": 3,
+ "watch_list": [
+  "gpt54",
+  "mistrall4",
+  "musesparkopen",
+  "gem4neon",
+  "opus55",
+  "gpt62astra"
+ ],
+ "watch_list_effects": {
+  "gpt54": {
+   "LOW": 0.8,
+   "HIGH": 0.8,
+   "human_resolved": 0.8
+  },
+  "mistrall4": {
+   "LOW": 0.8,
+   "HIGH": 0.8,
+   "human_resolved": 0.8
+  },
+  "musesparkopen": {
+   "LOW": 0.6,
+   "HIGH": 0.5,
+   "human_resolved": 0.6
+  },
+  "gem4neon": {
+   "LOW": 0.0,
+   "HIGH": 0.0,
+   "human_resolved": 0.0
+  },
+  "opus55": {
+   "LOW": 0.0,
+   "HIGH": 0.1,
+   "human_resolved": 0.0
+  },
+  "gpt62astra": {
+   "LOW": 0.15,
+   "HIGH": 0.45,
+   "human_resolved": 0.15
+  }
+ }
+}

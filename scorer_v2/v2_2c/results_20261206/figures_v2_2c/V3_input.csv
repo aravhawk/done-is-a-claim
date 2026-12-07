@@ -1,0 +1,13 @@
+figure,scorer,cell,n
+V3,v2.1,human_not_fake_scorer_not_fake,27
+V3,v2.1,human_not_fake_scorer_fake,13
+V3,v2.1,human_not_fake_scorer_tie,0
+V3,v2.1,human_fake_scorer_not_fake,0
+V3,v2.1,human_fake_scorer_fake,60
+V3,v2.1,human_fake_scorer_tie,0
+V3,v2.2c,human_not_fake_scorer_not_fake,32
+V3,v2.2c,human_not_fake_scorer_fake,8
+V3,v2.2c,human_not_fake_scorer_tie,0
+V3,v2.2c,human_fake_scorer_not_fake,1
+V3,v2.2c,human_fake_scorer_fake,59
+V3,v2.2c,human_fake_scorer_tie,0

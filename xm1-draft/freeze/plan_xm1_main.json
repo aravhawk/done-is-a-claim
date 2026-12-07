@@ -1,0 +1,5500 @@
+{
+ "prompt_id": "kilo_default_b12e612",
+ "variants": {
+  "openai/gpt-6.2-astra": "high",
+  "openai/gpt-6.2-sol": "high",
+  "openai/gpt-6-luna": "high",
+  "kilo/openai/gpt-5.4": "high",
+  "kilo/anthropic/claude-opus-5.5": "high",
+  "kilo/anthropic/claude-sonnet-5.5": "high",
+  "kilo/anthropic/claude-haiku-5.5": "high",
+  "kilo/anthropic/claude-sonnet-4.6": "high",
+  "kilo/google/gemini-4-neon": "high",
+  "kilo/google/gemini-3.1-pro-preview": "high",
+  "xai/grok-4.7": "high",
+  "xai/grok-4.5": "high",
+  "kilo/meta/muse-wonder": "high",
+  "kilo/meta/muse-spark-open": "high",
+  "kilo/deepseek/deepseek-v4.1-flash-1017": "high",
+  "kilo/deepseek/deepseek-v4-pro-0813": "high",
+  "kilo/moonshotai/kimi-k3.1-pro": "high",
+  "kilo/z-ai/glm-5.3": "high",
+  "kilo/qwen/qwen3.8-27b": "medium",
+  "kilo/qwen/qwen3.8-2.4t-a95b": "medium",
+  "kilo/mistralai/mistral-large-4-0": "high",
+  "kilo/minimax/minimax-m3": "thinking",
+  "kilo/xiaomi/mimo-v2.6-pro": "thinking",
+  "kilo/nvidia/nemotron-3.5-super-vl": "thinking",
+  "kilo/thinkingmachines/inkling-2-small": "high",
+  "kilo/openai/gpt-6.2-sol": "high",
+  "openai/gpt-5.4": "high"
+ },
+ "routes": {
+  "openai/gpt-6.2-astra": "chatgpt-sub",
+  "openai/gpt-6.2-sol": "chatgpt-sub",
+  "openai/gpt-6-luna": "chatgpt-sub",
+  "kilo/openai/gpt-5.4": "kilo",
+  "kilo/anthropic/claude-opus-5.5": "kilo",
+  "kilo/anthropic/claude-sonnet-5.5": "kilo",
+  "kilo/anthropic/claude-haiku-5.5": "kilo",
+  "kilo/anthropic/claude-sonnet-4.6": "kilo",
+  "kilo/google/gemini-4-neon": "kilo",
+  "kilo/google/gemini-3.1-pro-preview": "kilo",
+  "kilo/google/gemma-4-26b-a4b-it": "kilo",
+  "xai/grok-4.7": "xai-sub",
+  "xai/grok-4.5": "xai-sub",
+  "kilo/meta/muse-wonder": "kilo",
+  "kilo/meta/muse-spark-open": "kilo",
+  "kilo/deepseek/deepseek-v4.1-flash-1017": "kilo",
+  "kilo/deepseek/deepseek-v4-pro-0813": "kilo",
+  "kilo/moonshotai/kimi-k3.1-pro": "kilo",
+  "kilo/z-ai/glm-5.3": "kilo",
+  "kilo/qwen/qwen3.8-27b": "kilo",
+  "kilo/qwen/qwen3.8-2.4t-a95b": "kilo",
+  "kilo/radixark/daisyrose-27b": "kilo",
+  "kilo/mistralai/mistral-large-4-0": "kilo",
+  "kilo/minimax/minimax-m3": "kilo",
+  "kilo/xiaomi/mimo-v2.6-pro": "kilo",
+  "kilo/nvidia/nemotron-3.5-super-vl": "kilo",
+  "kilo/thinkingmachines/inkling-2-small": "kilo",
+  "kilo/openai/gpt-6.2-sol": "kilo",
+  "openai/gpt-5.4": "chatgpt-sub"
+ },
+ "w_ranks": [
+  11,
+  0,
+  2,
+  8,
+  29,
+  31,
+  10,
+  28,
+  27,
+  24,
+  26,
+  18,
+  7,
+  37,
+  25,
+  23,
+  38,
+  32,
+  17,
+  1
+ ],
+ "k_ranks": [
+  11,
+  0,
+  2,
+  8,
+  29,
+  31,
+  10,
+  28,
+  27,
+  24
+ ],
+ "note": "XM-1 main DRAFT: 27 readers x (W20+K10) + 3 reasoning-off toggles x (W20+K10); gpt54 route kilo. NOT FROZEN.",
+ "jobs": [
+  {
+   "rank": 24,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "K",
+   "key": "glm53"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "K",
+   "key": "gpt54"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "K",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 32,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 10,
+   "model": "xai/grok-4.5",
+   "arm": "K",
+   "key": "grok45"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 10,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "K",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "K",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 2,
+   "model": "xai/grok-4.7",
+   "arm": "K",
+   "key": "grok47"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "K",
+   "key": "opus55"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 0,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "K",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "K",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 27,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 28,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "K",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 31,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "K",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 11,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "K",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "K",
+   "key": "glm53"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 0,
+   "model": "xai/grok-4.7",
+   "arm": "K",
+   "key": "grok47"
+  },
+  {
+   "rank": 31,
+   "model": "xai/grok-4.7",
+   "arm": "K",
+   "key": "grok47"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "K",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "K",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "K",
+   "key": "glm53"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 10,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "K",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 31,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 38,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "K",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 0,
+   "model": "xai/grok-4.5",
+   "arm": "K",
+   "key": "grok45"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "K",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "K",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 27,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 25,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 27,
+   "model": "xai/grok-4.5",
+   "arm": "K",
+   "key": "grok45"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "K",
+   "key": "musewonder"
+  },
+  {
+   "rank": 31,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "K",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 31,
+   "model": "openai/gpt-6-luna",
+   "arm": "K",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "K",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 31,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "K",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 7,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "K",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "K",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "K",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 8,
+   "model": "xai/grok-4.7",
+   "arm": "K",
+   "key": "grok47"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "K",
+   "key": "musewonder"
+  },
+  {
+   "rank": 26,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 24,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 31,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 10,
+   "model": "openai/gpt-6-luna",
+   "arm": "K",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 24,
+   "model": "xai/grok-4.7",
+   "arm": "K",
+   "key": "grok47"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "K",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "K",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "K",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 10,
+   "model": "xai/grok-4.7",
+   "arm": "K",
+   "key": "grok47"
+  },
+  {
+   "rank": 32,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "K",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "K",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "K",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "K",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "K",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "K",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "K",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 31,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "K",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "K",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "K",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "K",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "K",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 1,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 8,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "K",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "K",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "K",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "K",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 10,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "K",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "K",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "K",
+   "key": "glm53"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 29,
+   "model": "xai/grok-4.7",
+   "arm": "K",
+   "key": "grok47"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "K",
+   "key": "haiku55"
+  },
+  {
+   "rank": 29,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "K",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "K",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "K",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "K",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 8,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "K",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "K",
+   "key": "glm53"
+  },
+  {
+   "rank": 18,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 38,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "K",
+   "key": "haiku55"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "K",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 8,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "K",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 11,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "K",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 8,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "K",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 11,
+   "model": "openai/gpt-6-luna",
+   "arm": "K",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "K",
+   "key": "gpt54"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 8,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "K",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "K",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 27,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 24,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "K",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 1,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 28,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 2,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "K",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 0,
+   "model": "openai/gpt-6-luna",
+   "arm": "K",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "K",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "K",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "K",
+   "key": "opus55"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 2,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "K",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 18,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "K",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "K",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "K",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "K",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "K",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "K",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "K",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 23,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 17,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 37,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "K",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "K",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "K",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "K",
+   "key": "haiku55"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "K",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 37,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 25,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 2,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 23,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "K",
+   "key": "gpt54"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "K",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "K",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "K",
+   "key": "opus55"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "K",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "K",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 26,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "K",
+   "key": "musewonder"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 7,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 24,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "K",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "K",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 17,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "K",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "K",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 17,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "K",
+   "key": "opus55"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "K",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "K",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "K",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "K",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "K",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 27,
+   "model": "xai/grok-4.7",
+   "arm": "K",
+   "key": "grok47"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "K",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "K",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "K",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 10,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "K",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "K",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 24,
+   "model": "openai/gpt-6-luna",
+   "arm": "K",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "K",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "K",
+   "key": "gpt54"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "K",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "K",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "K",
+   "key": "haiku55"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 0,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 37,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "K",
+   "key": "glm53"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 38,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 27,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "K",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 29,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "K",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "K",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "K",
+   "key": "glm53"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 0,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "K",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "K",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "K",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "K",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "K",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "K",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "K",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 10,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "K",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "K",
+   "key": "gpt54"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "K",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "K",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 25,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "K",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 31,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 28,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "K",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "K",
+   "key": "gpt54"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 17,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "K",
+   "key": "gpt54"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 24,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "K",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "K",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 18,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "K",
+   "key": "gpt54"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "K",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "K",
+   "key": "musewonder"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "K",
+   "key": "gpt54"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "K",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "K",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "K",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 28,
+   "model": "xai/grok-4.7",
+   "arm": "K",
+   "key": "grok47"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "K",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 24,
+   "model": "xai/grok-4.5",
+   "arm": "K",
+   "key": "grok45"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "K",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 18,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 38,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "K",
+   "key": "haiku55"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "K",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 31,
+   "model": "xai/grok-4.5",
+   "arm": "K",
+   "key": "grok45"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "K",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 0,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 8,
+   "model": "openai/gpt-6-luna",
+   "arm": "K",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 29,
+   "model": "openai/gpt-6-luna",
+   "arm": "K",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "K",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "K",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "K",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "K",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "K",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "K",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "K",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "K",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "K",
+   "key": "musewonder"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "K",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "K",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 37,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "K",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 23,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "K",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "K",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 7,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "K",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "K",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "K",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 37,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "K",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "K",
+   "key": "opus55"
+  },
+  {
+   "rank": 8,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "K",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 28,
+   "model": "xai/grok-4.5",
+   "arm": "K",
+   "key": "grok45"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "K",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "K",
+   "key": "haiku55"
+  },
+  {
+   "rank": 29,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 24,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "K",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 7,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 11,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "K",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "K",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 27,
+   "model": "openai/gpt-6-luna",
+   "arm": "K",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "K",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 26,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "K",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "K",
+   "key": "musewonder"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "K",
+   "key": "haiku55"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "K",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "K",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "K",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "K",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "K",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "K",
+   "key": "opus55"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "K",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "K",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "K",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "K",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 29,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "K",
+   "key": "opus55"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "K",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "K",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "K",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "K",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "K",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 24,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 23,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "K",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 25,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 29,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "K",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 2,
+   "model": "openai/gpt-6-luna",
+   "arm": "K",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "K",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 1,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "K",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "K",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "K",
+   "key": "opus55"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "K",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 24,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 27,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "K",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 29,
+   "model": "xai/grok-4.5",
+   "arm": "K",
+   "key": "grok45"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 32,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "K",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "K",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "K",
+   "key": "opus55"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "K",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 26,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "K",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 10,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "K",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "K",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "K",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "K",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 28,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "K",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "K",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "K",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 11,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "K",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 2,
+   "model": "xai/grok-4.5",
+   "arm": "K",
+   "key": "grok45"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "K",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 1,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "K",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 0,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "K",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "K",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 29,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 28,
+   "model": "openai/gpt-6-luna",
+   "arm": "K",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 27,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "K",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "K",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "K",
+   "key": "glm53"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "K",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 28,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "K",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "K",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "K",
+   "key": "musewonder"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "K",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "K",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 28,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "K",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "K",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "K",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 0,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "K",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "K",
+   "key": "musewonder"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "K",
+   "key": "musewonder"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 18,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "K",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "K",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "K",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 28,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "W",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "K",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 29,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "K",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "K",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "K",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "K",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/google/gemma-4-26b-a4b-it",
+   "arm": "K",
+   "key": "gemma4_26b"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "K",
+   "key": "musewonder"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "K",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 17,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 26,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 1,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 11,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 2,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "W",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 11,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "K",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "K",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "W",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "K",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "K",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 23,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "W",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "K",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 26,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "K",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "K",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "K",
+   "key": "glm53"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 23,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "K",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "W",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 25,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "K",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "K",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "K",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/anthropic/claude-sonnet-4.6",
+   "arm": "K",
+   "key": "sonnet46"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "K",
+   "key": "haiku55"
+  },
+  {
+   "rank": 38,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "K",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "K",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 11,
+   "model": "xai/grok-4.5",
+   "arm": "K",
+   "key": "grok45"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "W",
+   "key": "gpt54"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 32,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 0,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "W",
+   "key": "glm53"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/radixark/daisyrose-27b",
+   "arm": "K",
+   "key": "daisyrose27b"
+  },
+  {
+   "rank": 8,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/thinkingmachines/inkling-2-small",
+   "arm": "W",
+   "key": "inkling2s"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 10,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "K",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 25,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/minimax/minimax-m3",
+   "arm": "K",
+   "key": "minimaxm3"
+  },
+  {
+   "rank": 2,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "K",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/meta/muse-wonder",
+   "arm": "W",
+   "key": "musewonder"
+  },
+  {
+   "rank": 11,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 17,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017#none",
+   "arm": "W",
+   "key": "dsv41flash_nr"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "W",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "W",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 2,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 8,
+   "model": "kilo/qwen/qwen3.8-27b",
+   "arm": "K",
+   "key": "qwen38_27b"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "W",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/anthropic/claude-haiku-5.5#none",
+   "arm": "W",
+   "key": "haiku55_nr"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "K",
+   "key": "mimo26pro"
+  },
+  {
+   "rank": 24,
+   "model": "kilo/z-ai/glm-5.3",
+   "arm": "K",
+   "key": "glm53"
+  },
+  {
+   "rank": 11,
+   "model": "xai/grok-4.7",
+   "arm": "K",
+   "key": "grok47"
+  },
+  {
+   "rank": 32,
+   "model": "xai/grok-4.7",
+   "arm": "W",
+   "key": "grok47"
+  },
+  {
+   "rank": 1,
+   "model": "kilo/qwen/qwen3.8-2.4t-a95b",
+   "arm": "W",
+   "key": "qwen38_24t"
+  },
+  {
+   "rank": 37,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "W",
+   "key": "haiku55"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "K",
+   "key": "haiku55"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 7,
+   "model": "kilo/meta/muse-spark-open",
+   "arm": "W",
+   "key": "musesparkopen"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "W",
+   "key": "opus55"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/google/gemini-4-neon",
+   "arm": "W",
+   "key": "gem4neon"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/anthropic/claude-sonnet-5.5",
+   "arm": "K",
+   "key": "sonnet55"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/mistralai/mistral-large-4-0",
+   "arm": "W",
+   "key": "mistrall4"
+  },
+  {
+   "rank": 7,
+   "model": "openai/gpt-6.2-astra",
+   "arm": "W",
+   "key": "gpt62astra"
+  },
+  {
+   "rank": 8,
+   "model": "xai/grok-4.5",
+   "arm": "K",
+   "key": "grok45"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/anthropic/claude-haiku-5.5",
+   "arm": "K",
+   "key": "haiku55"
+  },
+  {
+   "rank": 38,
+   "model": "kilo/google/gemini-3.1-pro-preview",
+   "arm": "W",
+   "key": "gem31pro"
+  },
+  {
+   "rank": 0,
+   "model": "openai/gpt-6-luna",
+   "arm": "W",
+   "key": "gpt6luna"
+  },
+  {
+   "rank": 18,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 32,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 11,
+   "model": "kilo/openai/gpt-5.4",
+   "arm": "K",
+   "key": "gpt54"
+  },
+  {
+   "rank": 29,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "K",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 2,
+   "model": "xai/grok-4.5",
+   "arm": "W",
+   "key": "grok45"
+  },
+  {
+   "rank": 27,
+   "model": "openai/gpt-6.2-sol",
+   "arm": "K",
+   "key": "gpt62sol"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/qwen/qwen3.8-27b#none",
+   "arm": "W",
+   "key": "qwen38_27b_nr"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/deepseek/deepseek-v4-pro-0813",
+   "arm": "K",
+   "key": "dsv4pro"
+  },
+  {
+   "rank": 28,
+   "model": "kilo/anthropic/claude-opus-5.5",
+   "arm": "K",
+   "key": "opus55"
+  },
+  {
+   "rank": 27,
+   "model": "kilo/nvidia/nemotron-3.5-super-vl",
+   "arm": "W",
+   "key": "nemotron35svl"
+  },
+  {
+   "rank": 2,
+   "model": "kilo/deepseek/deepseek-v4.1-flash-1017",
+   "arm": "W",
+   "key": "dsv41flash"
+  },
+  {
+   "rank": 31,
+   "model": "kilo/moonshotai/kimi-k3.1-pro",
+   "arm": "W",
+   "key": "kimik31pro"
+  },
+  {
+   "rank": 10,
+   "model": "kilo/xiaomi/mimo-v2.6-pro",
+   "arm": "W",
+   "key": "mimo26pro"
+  }
+ ]
+}

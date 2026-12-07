@@ -1,0 +1,3 @@
+figure,scorer,agreement,wilson_lo,wilson_hi,tie_lo,tie_hi,n_completed,color
+V1,v2.1,0.87,0.7901964855992357,0.9224283257275948,0.87,0.87,100,#1f77b4
+V1,v2.2c,0.91,0.837737871472837,0.9519274599974348,0.91,0.91,100,#ff7f0e

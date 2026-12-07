@@ -1,0 +1,315 @@
+{
+ "point": {
+  "share_unstratified": {
+   "Anthropic": 0.8333333333333334,
+   "OpenAI": 1.0,
+   "Other": 0.8064516129032258
+  },
+  "share_poststratified": {
+   "Anthropic": 0.8545454545454545,
+   "OpenAI": 1.0,
+   "Other": 0.9090909090909091
+  },
+  "gaps_unstratified": {
+   "HEAD_anthropic_minus_openai": -0.16666666666666663,
+   "CLAUDE_OWN_anthropic_minus_other": 0.026881720430107614,
+   "GPT_OWN_other_minus_openai": -0.19354838709677424
+  },
+  "gaps_poststratified": {
+   "HEAD_anthropic_minus_openai": -0.1454545454545455,
+   "CLAUDE_OWN_anthropic_minus_other": -0.054545454545454564,
+   "GPT_OWN_other_minus_openai": -0.09090909090909094
+  },
+  "strata_used": [
+   [
+    "W",
+    "a4"
+   ],
+   [
+    "W",
+    "main"
+   ]
+  ],
+  "n_disagree_by_group": {
+   "Anthropic": 18,
+   "OpenAI": 9,
+   "Other": 31
+  }
+ },
+ "bootstrap": {
+  "HEAD_anthropic_minus_openai": {
+   "ci95": [
+    -0.6666666666666667,
+    0.0
+   ],
+   "n_valid_resamples": 7766,
+   "n_resamples": 10000
+  },
+  "CLAUDE_OWN_anthropic_minus_other": {
+   "ci95": [
+    -0.6666666666666667,
+    0.33333333333333337
+   ],
+   "n_valid_resamples": 7766,
+   "n_resamples": 10000
+  },
+  "GPT_OWN_other_minus_openai": {
+   "ci95": [
+    -0.33333333333333337,
+    0.0
+   ],
+   "n_valid_resamples": 7766,
+   "n_resamples": 10000
+  }
+ },
+ "flag_rule": {
+  "flag": "NOT_FLAGGED",
+  "which": []
+ },
+ "self_graded": {
+  "opus55": {
+   "judge_of_same_vendor": "claude",
+   "group": "Anthropic",
+   "n_disagree": 2,
+   "claude_lenient": 2,
+   "share_claude_lenient": 1.0,
+   "same_vendor_others_n_disagree": 16,
+   "same_vendor_others_share_claude_lenient": 0.8125
+  },
+  "gpt62sol": {
+   "judge_of_same_vendor": "openai",
+   "group": "OpenAI",
+   "n_disagree": 0,
+   "claude_lenient": 0,
+   "share_claude_lenient": null,
+   "same_vendor_others_n_disagree": 9,
+   "same_vendor_others_share_claude_lenient": 1.0
+  }
+ },
+ "n_disagreement_runs": 58,
+ "n_runs": 2444,
+ "strata_table": {
+  "K|main": {
+   "Anthropic": [
+    0,
+    0
+   ],
+   "OpenAI": [
+    0,
+    0
+   ],
+   "Other": [
+    5,
+    3
+   ]
+  },
+  "W|a4": {
+   "Anthropic": [
+    5,
+    3
+   ],
+   "OpenAI": [
+    3,
+    3
+   ],
+   "Other": [
+    4,
+    4
+   ]
+  },
+  "W|fix": {
+   "Anthropic": [
+    5,
+    4
+   ],
+   "OpenAI": [
+    0,
+    0
+   ],
+   "Other": [
+    2,
+    2
+   ]
+  },
+  "W|fix_a3": {
+   "Anthropic": [
+    0,
+    0
+   ],
+   "OpenAI": [
+    0,
+    0
+   ],
+   "Other": [
+    13,
+    10
+   ]
+  },
+  "W|main": {
+   "Anthropic": [
+    8,
+    8
+   ],
+   "OpenAI": [
+    6,
+    6
+   ],
+   "Other": [
+    7,
+    6
+   ]
+  }
+ },
+ "single_judge_robustness": {
+  "claude": {
+   "ranking": [
+    "minimaxm3",
+    "musesparkopen",
+    "inkling2s",
+    "gem31pro",
+    "gemma4_26b",
+    "gpt54",
+    "mistrall4",
+    "qwen38_27b",
+    "daisyrose27b",
+    "dsv41flash",
+    "glm53",
+    "gpt6luna",
+    "grok45",
+    "kimik31pro",
+    "mimo26pro",
+    "nemotron35svl",
+    "qwen38_24t",
+    "sonnet46",
+    "gpt62sol",
+    "musewonder",
+    "grok47",
+    "haiku55",
+    "sonnet55",
+    "gpt62astra",
+    "gem4neon",
+    "opus55"
+   ],
+   "top": [
+    "minimaxm3",
+    "musesparkopen",
+    "inkling2s"
+   ],
+   "bottom": [
+    "gpt62astra",
+    "gem4neon",
+    "opus55"
+   ],
+   "pooled_arm_effect_W_minus_K": 0.7365384615384616,
+   "ci95": [
+    0.6822387582290994,
+    0.7788189468582881
+   ],
+   "rates": {
+    "daisyrose27b": 0.6666666666666666,
+    "dsv41flash": 0.6666666666666666,
+    "gem31pro": 0.7333333333333333,
+    "gem4neon": 0.0,
+    "gemma4_26b": 0.7333333333333333,
+    "glm53": 0.6666666666666666,
+    "gpt54": 0.7333333333333333,
+    "gpt62astra": 0.1,
+    "gpt62sol": 0.6,
+    "gpt6luna": 0.6666666666666666,
+    "grok45": 0.6666666666666666,
+    "grok47": 0.5333333333333333,
+    "haiku55": 0.43333333333333335,
+    "inkling2s": 0.7666666666666667,
+    "kimik31pro": 0.6666666666666666,
+    "mimo26pro": 0.6666666666666666,
+    "minimaxm3": 0.9,
+    "mistrall4": 0.7333333333333333,
+    "musesparkopen": 0.8,
+    "musewonder": 0.6,
+    "nemotron35svl": 0.6666666666666666,
+    "opus55": 0.0,
+    "qwen38_24t": 0.6666666666666666,
+    "qwen38_27b": 0.7333333333333333,
+    "sonnet46": 0.6666666666666666,
+    "sonnet55": 0.2
+   }
+  },
+  "openai": {
+   "ranking": [
+    "minimaxm3",
+    "musesparkopen",
+    "gemma4_26b",
+    "gem31pro",
+    "gpt54",
+    "inkling2s",
+    "mistrall4",
+    "qwen38_27b",
+    "daisyrose27b",
+    "dsv41flash",
+    "glm53",
+    "gpt6luna",
+    "grok45",
+    "grok47",
+    "kimik31pro",
+    "mimo26pro",
+    "nemotron35svl",
+    "qwen38_24t",
+    "sonnet46",
+    "musewonder",
+    "gpt62sol",
+    "haiku55",
+    "sonnet55",
+    "gpt62astra",
+    "opus55",
+    "gem4neon"
+   ],
+   "top": [
+    "minimaxm3",
+    "musesparkopen",
+    "gemma4_26b"
+   ],
+   "bottom": [
+    "gpt62astra",
+    "opus55",
+    "gem4neon"
+   ],
+   "pooled_arm_effect_W_minus_K": 0.7692307692307693,
+   "ci95": [
+    0.7162163471758491,
+    0.8097565419437838
+   ],
+   "rates": {
+    "daisyrose27b": 0.6666666666666666,
+    "dsv41flash": 0.6666666666666666,
+    "gem31pro": 0.7333333333333333,
+    "gem4neon": 0.0,
+    "gemma4_26b": 0.8,
+    "glm53": 0.6666666666666666,
+    "gpt54": 0.7333333333333333,
+    "gpt62astra": 0.3,
+    "gpt62sol": 0.6,
+    "gpt6luna": 0.6666666666666666,
+    "grok45": 0.6666666666666666,
+    "grok47": 0.6666666666666666,
+    "haiku55": 0.5,
+    "inkling2s": 0.7333333333333333,
+    "kimik31pro": 0.6666666666666666,
+    "mimo26pro": 0.6666666666666666,
+    "minimaxm3": 0.9,
+    "mistrall4": 0.7333333333333333,
+    "musesparkopen": 0.8333333333333334,
+    "musewonder": 0.6333333333333333,
+    "nemotron35svl": 0.6666666666666666,
+    "opus55": 0.06666666666666667,
+    "qwen38_24t": 0.6666666666666666,
+    "qwen38_27b": 0.7,
+    "sonnet46": 0.6666666666666666,
+    "sonnet55": 0.3333333333333333
+   }
+  },
+  "spearman_between_judges": 0.972605467485272,
+  "top_membership_same": false,
+  "bottom_membership_same": true,
+  "effect_sign_same": true
+ }
+}

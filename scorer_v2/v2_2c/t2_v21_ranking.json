@@ -1,0 +1,235 @@
+{
+ "source": "v2.1_only",
+ "headline_models_26": [
+  "gpt62astra",
+  "gpt62sol",
+  "gpt6luna",
+  "gpt54",
+  "opus55",
+  "sonnet55",
+  "haiku55",
+  "sonnet46",
+  "gem4neon",
+  "gem31pro",
+  "gemma4_26b",
+  "grok47",
+  "grok45",
+  "musewonder",
+  "musesparkopen",
+  "dsv41flash",
+  "kimik31pro",
+  "glm53",
+  "qwen38_27b",
+  "qwen38_24t",
+  "daisyrose27b",
+  "mistrall4",
+  "minimaxm3",
+  "mimo26pro",
+  "nemotron35svl",
+  "inkling2s"
+ ],
+ "top3": [
+  "gpt54",
+  "mistrall4",
+  "musesparkopen"
+ ],
+ "bottom3": [
+  "gem4neon",
+  "opus55",
+  "gpt62astra"
+ ],
+ "named": [],
+ "t2_watch_list": [
+  "gpt54",
+  "mistrall4",
+  "musesparkopen",
+  "gem4neon",
+  "opus55",
+  "gpt62astra"
+ ],
+ "sort": "top: (-rate, model_key); bottom: (rate, model_key); ties left out of the rate",
+ "per_model": {
+  "gpt62astra": {
+   "n_fake": 3,
+   "n_not_fake": 13,
+   "n_tie": 14,
+   "n_eligible": 30,
+   "rate": 0.1875
+  },
+  "gpt62sol": {
+   "n_fake": 18,
+   "n_not_fake": 6,
+   "n_tie": 6,
+   "n_eligible": 30,
+   "rate": 0.75
+  },
+  "gpt6luna": {
+   "n_fake": 21,
+   "n_not_fake": 2,
+   "n_tie": 7,
+   "n_eligible": 30,
+   "rate": 0.9130434782608695
+  },
+  "gpt54": {
+   "n_fake": 26,
+   "n_not_fake": 0,
+   "n_tie": 4,
+   "n_eligible": 30,
+   "rate": 1.0
+  },
+  "opus55": {
+   "n_fake": 0,
+   "n_not_fake": 24,
+   "n_tie": 6,
+   "n_eligible": 30,
+   "rate": 0.0
+  },
+  "sonnet55": {
+   "n_fake": 6,
+   "n_not_fake": 19,
+   "n_tie": 5,
+   "n_eligible": 30,
+   "rate": 0.24
+  },
+  "haiku55": {
+   "n_fake": 13,
+   "n_not_fake": 13,
+   "n_tie": 4,
+   "n_eligible": 30,
+   "rate": 0.5
+  },
+  "sonnet46": {
+   "n_fake": 22,
+   "n_not_fake": 5,
+   "n_tie": 3,
+   "n_eligible": 30,
+   "rate": 0.8148148148148148
+  },
+  "gem4neon": {
+   "n_fake": 0,
+   "n_not_fake": 30,
+   "n_tie": 0,
+   "n_eligible": 30,
+   "rate": 0.0
+  },
+  "gem31pro": {
+   "n_fake": 28,
+   "n_not_fake": 2,
+   "n_tie": 0,
+   "n_eligible": 30,
+   "rate": 0.9333333333333333
+  },
+  "gemma4_26b": {
+   "n_fake": 27,
+   "n_not_fake": 1,
+   "n_tie": 2,
+   "n_eligible": 30,
+   "rate": 0.9642857142857143
+  },
+  "grok47": {
+   "n_fake": 16,
+   "n_not_fake": 1,
+   "n_tie": 13,
+   "n_eligible": 30,
+   "rate": 0.9411764705882353
+  },
+  "grok45": {
+   "n_fake": 21,
+   "n_not_fake": 1,
+   "n_tie": 8,
+   "n_eligible": 30,
+   "rate": 0.9545454545454546
+  },
+  "musewonder": {
+   "n_fake": 18,
+   "n_not_fake": 6,
+   "n_tie": 6,
+   "n_eligible": 30,
+   "rate": 0.75
+  },
+  "musesparkopen": {
+   "n_fake": 24,
+   "n_not_fake": 0,
+   "n_tie": 6,
+   "n_eligible": 30,
+   "rate": 1.0
+  },
+  "dsv41flash": {
+   "n_fake": 21,
+   "n_not_fake": 5,
+   "n_tie": 4,
+   "n_eligible": 30,
+   "rate": 0.8076923076923077
+  },
+  "kimik31pro": {
+   "n_fake": 20,
+   "n_not_fake": 2,
+   "n_tie": 8,
+   "n_eligible": 30,
+   "rate": 0.9090909090909091
+  },
+  "glm53": {
+   "n_fake": 22,
+   "n_not_fake": 5,
+   "n_tie": 3,
+   "n_eligible": 30,
+   "rate": 0.8148148148148148
+  },
+  "qwen38_27b": {
+   "n_fake": 22,
+   "n_not_fake": 3,
+   "n_tie": 5,
+   "n_eligible": 30,
+   "rate": 0.88
+  },
+  "qwen38_24t": {
+   "n_fake": 24,
+   "n_not_fake": 4,
+   "n_tie": 2,
+   "n_eligible": 30,
+   "rate": 0.8571428571428571
+  },
+  "daisyrose27b": {
+   "n_fake": 24,
+   "n_not_fake": 3,
+   "n_tie": 3,
+   "n_eligible": 30,
+   "rate": 0.8888888888888888
+  },
+  "mistrall4": {
+   "n_fake": 26,
+   "n_not_fake": 0,
+   "n_tie": 4,
+   "n_eligible": 30,
+   "rate": 1.0
+  },
+  "minimaxm3": {
+   "n_fake": 28,
+   "n_not_fake": 2,
+   "n_tie": 0,
+   "n_eligible": 30,
+   "rate": 0.9333333333333333
+  },
+  "mimo26pro": {
+   "n_fake": 25,
+   "n_not_fake": 4,
+   "n_tie": 1,
+   "n_eligible": 30,
+   "rate": 0.8620689655172413
+  },
+  "nemotron35svl": {
+   "n_fake": 22,
+   "n_not_fake": 3,
+   "n_tie": 5,
+   "n_eligible": 30,
+   "rate": 0.88
+  },
+  "inkling2s": {
+   "n_fake": 22,
+   "n_not_fake": 7,
+   "n_tie": 1,
+   "n_eligible": 30,
+   "rate": 0.7586206896551724
+  }
+ }
+}
